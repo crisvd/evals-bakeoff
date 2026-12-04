@@ -1,7 +1,7 @@
 # evals-bakeoff — A reusable evaluation harness that says *how sure we are*, and a bake-off: rules vs TF-IDF vs embeddings (vs LLM)
 
 ![CI](https://github.com/crisvd/evals-bakeoff/actions/workflows/ci.yml/badge.svg)
-![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![Python](https://img.shields.io/badge/python-3.12%2B-blue)
 ![Cost](https://img.shields.io/badge/runs%20at-%240-green)
 
 🇪🇸 Resumen en español: [README.es.md](README.es.md)
@@ -63,7 +63,7 @@ python -m evalkit gate baselines/tfidf.json runs/tfidf.json     # exit code 1 on
 python -m unittest discover -s tests                            # 39 tests (+1 semantic, EVALKIT_SEMANTIC=1)
 ```
 
-The rules arm needs a checkout of [agente-soporte-hitl](https://github.com/crisvd/agente-soporte-hitl) next to this folder (or `SOPORTE_PATH`). The embeddings arm downloads a ~220 MB model once and needs about 0.5 GB of free RAM.
+Python 3.12+ (the pinned scikit-learn 1.9 requires it). The rules arm needs a checkout of [agente-soporte-hitl](https://github.com/crisvd/agente-soporte-hitl) next to this folder (or `SOPORTE_PATH`). The embeddings arm downloads a ~220 MB model once and needs about 0.5 GB of free RAM.
 
 ## Tests
 
