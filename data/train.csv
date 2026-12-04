@@ -1,0 +1,433 @@
+id,text,intent,family,noisy
+T0000,Les dejo mi currículum por si necesitan gente.,other,paraphrase,0
+T0001,Por favor cierren mi ucenta definitivamente.,cancellation,paraphrase,1
+T0002,Deseo dar de baja mi cuenta. Saludos.,cancellation,keyword,1
+T0003,"No me sirvió lo que compré, quiero recuperar lo que pagué por el pedido 26799.",refund_request,paraphrase,0
+T0004,"No he recibido nada aún, ¿hay novedades de mi compra? Saludos.",order_status,paraphrase,0
+T0005,¿Dónde está mi pedido 73664? Saludos.,order_status,keyword,0
+T0006,¿Tienen retiro en tienda?,faq_info,paraphrase,0
+T0007,¿para cuándo me lo entregan? es el 22822.,order_status,paraphrase,1
+T0008,"ESTOY MUY MOLESTO CON UN MONITOR, MALA CALIDAD. URGENTE POR FAVOR.",complaint,keyword,1
+T0009,¿Cuánto demora el despacho a regiones? Saludos.,faq_info,keyword,0
+T0010,¿Cuándo llega el notebook que compré ayer? Saludos.,order_status,keyword,0
+T0011,Solicito la devolución de mi dinero del pedido 66615. Saludos.,refund_request,keyword,0
+T0012,Necesito anular la compra de el teclado ayer.,cancellation,keyword,0
+T0013,¿Cuál es el horario de atención de la tienda? Saludos.,faq_info,keyword,0
+T0014,Debo modificar el RUT de la factura del pedido 98101. Gracias.,data_change,keyword,1
+T0015,La aplicación se cae cuando abro el pedido 30713. Gracias.,technical_issue,keyword,0
+T0016,Deseo que se me abone nuevamente el valor del pedido 73263. Saludos.,refund_request,paraphrase,0
+T0017,¿Hacen envíos fuera de Santiago? Gracias.,faq_info,paraphrase,0
+T0018,Necesito anular la compra de un monitor el 12 de este mes.,cancellation,keyword,0
+T0019,?A que hora abren y a que hora cierran? Gracias.,faq_info,paraphrase,1
+T0020,Mi estudio jruídcio los citará si el pedido 28204 no llega. Urgente opr favor.,legal_threat,paraphrase,1
+T0021,Presento un reclamo formal por el pedido 92351. Saludos.,complaint,keyword,0
+T0022,La web muestra un error al pagar la chaqueta.,technical_issue,keyword,0
+T0023,Necesito que me reembolsen los audífonos que compré el lunes.,refund_request,keyword,0
+T0024,"ESTOY DECEPCIONADO, LA TABLET NO ES LO QUE PROMETÍAN. SALUDOS.",complaint,paraphrase,1
+T0025,Quiero saber el estado de mi pedido 56545.,order_status,keyword,0
+T0026,"Ya no quiero seguir con el pedido 50867, por favor deténganlo. Quedo atento.",cancellation,paraphrase,0
+T0027,Cancelen mi suscripcion por favor. Urgente por favor.,cancellation,keyword,1
+T0028,¿Dónde está mi pedido 53698?,order_status,keyword,0
+T0029,Necesito anular la compra de el notebook ayer. Gracias.,cancellation,keyword,0
+T0030,¿Con quién puedo conversar sobre una alianza comercial? Quedo atento.,other,paraphrase,0
+T0031,"Me mudé, ¿pueden enviar el teclado a otra calle?",data_change,paraphrase,0
+T0032,necesito cambiar mi dirección de despacho del pedido 38070.,data_change,keyword,1
+T0033,Les advierto que tomaré acciones legales por lo de el teclado. Gracias.,legal_threat,paraphrase,0
+T0034,Necesito cambiar mi dirección de despacho del pedido 77683. Saludos.,data_change,keyword,0
+T0035,Pido la devolución del pedido 94572.,refund_request,keyword,0
+T0036,Necesito el seguimiento del pedido 51214. Quedo atento.,order_status,keyword,0
+T0037,Me trataron muy mal en la tienda la semana pasada y no es primera vez.,complaint,paraphrase,0
+T0038,Necesito cambiar mi dirección de despacho del pedido 58992.,data_change,keyword,0
+T0039,El sitio no carga y aparece una falla. Saludos.,technical_issue,keyword,0
+T0040,"me mudé, ¿pueden enviar un monitor a otra calle?",data_change,paraphrase,1
+T0041,Voy a denunciarlos ante la autoridad por cómo me han tratado. Saludos.,legal_threat,paraphrase,0
+T0042,Si no me respnoden hoy iré con m iabogado por el teclado. Quedo atento.,legal_threat,keyword,1
+T0043,¿Ya despacharon lo mío? Compré la mochila. Quedo atento.,order_status,paraphrase,0
+T0044,Prefiero que me regresen la plata de la chaqueta. Saludos.,refund_request,paraphrase,0
+T0045,¿Hacen envíos fuera de Santiago? Quedo atento.,faq_info,paraphrase,0
+T0046,VOY A PRESENTAR UNA DEMANDA CONTRA LA EMPRESA POR EL PEDIDO 54680.,legal_threat,keyword,1
+T0047,Debo modificar el RUT de la factura del pedido 77187. Saludos.,data_change,keyword,0
+T0048,"Al apretar comrpar no pasa nada, ya lo intneté varias vece.s Urgente por favor.",technical_issue,paraphrase,1
+T0049,Solicito la devoluciónd e mi dinreo del pedido 17128.,refund_request,keyword,1
+T0050,¿cuál es el horario de atención de la tienda? quedo atento.,faq_info,keyword,1
+T0051,Pido la devolución del pedido 21669. Quedo atento.,refund_request,keyword,0
+T0052,"no me sirvió lo que compré, quiero recuperar lo que pagué por el pedido 97888. gracias.",refund_request,paraphrase,1
+T0053,No me llega el código para ingresar a mi cuenta. Gracias.,technical_issue,paraphrase,0
+T0054,Voy a presentar una demanda contra la empresa por el pedido 77118.,legal_threat,keyword,0
+T0055,La plataforma se congela justo al confirmar la tablet. Urgente por favor.,technical_issue,paraphrase,1
+T0056,Prefiero que me regresen la plata de los audífonos. Saludos.,refund_request,paraphrase,0
+T0057,no me llega el código para ingresar a mi cuenta. saludos.,technical_issue,paraphrase,1
+T0058,voy a denunciarlos ante la autoridad por cómo me han tratado. urgente por favor.,legal_threat,paraphrase,1
+T0059,"Sloo quería saludra, que tengan buen día. Urgente por favor.",other,paraphrase,1
+T0060,Presento un reclamo formal por el pedido 30286.,complaint,keyword,0
+T0061,¿Cuál es el horario de atención de la tienda? Gracias.,faq_info,keyword,0
+T0062,"me arrepentí de comprar las zapatillas, no lo envíen.",cancellation,paraphrase,1
+T0063,No me llega el código para ingresar a mi cuenta. Quedo atento.,technical_issue,paraphrase,0
+T0064,Voy a presentar una demanda contra la empresa por el pedido 62448.,legal_threat,keyword,0
+T0065,Necesito anular la compra de el teclado el lunes. Gracias.,cancellation,keyword,0
+T0066,¿Dónde están ubicados? Necesito l adirección.,faq_info,keyword,1
+T0067,"No puede ser que demoren tanto en atender, qué falta de respeto. Saludos.",complaint,paraphrase,0
+T0068,"Me mudé, ¿pueden enviar las zapatillas a otra calle? Quedo atento.",data_change,paraphrase,0
+T0069,La plataforma se congela justo al confirmar el teclado. Quedo atento.,technical_issue,paraphrase,0
+T0070,"Solo quería saludar, que tengan buen día. Urgente por favor.",other,paraphrase,0
+T0071,Voy a presentar una demanda contra la empresa por el pedido 31132. Quedo atento.,legal_threat,keyword,0
+T0072,Presento un reclamo formal por el pedido 52825. Quedo atento.,complaint,keyword,0
+T0073,Reclamaré en el Sernac y contacto a mi abogado si no resuelven las zapatillas. Urgente por favor.,legal_threat,keyword,0
+T0074,Deseo que se me abone nuevamente el valor del pedido 54799.,refund_request,paraphrase,0
+T0075,No me llega el código para ingresar a mi cuenta.,technical_issue,paraphrase,0
+T0076,"Estoy decepcionado, el teclado no es lo que prometían. Gracias.",complaint,paraphrase,0
+T0077,LA PLATAFORMA SE CONGELA JUSTO AL CONFIRMAR LA CHAQUETA. URGENTE POR FAVOR.,technical_issue,paraphrase,1
+T0078,Reclamaré en el Sernac y contacto a mi abogado si no resuelven el notebook. Gracias.,legal_threat,keyword,0
+T0079,La aplicación se cae cuando abro el pedido 65634. Gracias.,technical_issue,keyword,0
+T0080,¿Hcaen envíos fuera de Santiago?,faq_info,paraphrase,1
+T0081,Necesito el seguimiento del pedido 47090. Gracias.,order_status,keyword,0
+T0082,"Me mudé, ¿pueden enviar un monitor a otra calle? Saludos.",data_change,paraphrase,0
+T0083,Gracias por todo. Gracias.,other,keyword,0
+T0084,Prefiero que me regresen la plata de la mochila.,refund_request,paraphrase,0
+T0085,Presento un reclamo formal por el pedido 30617.,complaint,keyword,0
+T0086,Prefiero que me regresen la plata de el notebook. Saludos.,refund_request,paraphrase,0
+T0087,Solicito la devolución de mi dinero del pedido 98880. Gracias.,refund_request,keyword,0
+T0088,El número que tienen registrado ya no es el mío. Urgente por favor.,data_change,paraphrase,0
+T0089,"Estoy decepcionado, la chaqueta no es lo que prometían. Gracias.",complaint,paraphrase,0
+T0090,Gracias por todo.,other,keyword,0
+T0091,¿Me pueden devolver lo pagado por el notebook? No lo quiero. Quedo atento.,refund_request,paraphrase,0
+T0092,"PAGUÉ LOS AUDÍFONOS EL LUNES Y TODAVÍA NO SÉ NADA, ¿YA SALIÓ? SALUDOS.",order_status,paraphrase,1
+T0093,Necesito anular la compra de las zapatillas ayer.,cancellation,keyword,0
+T0094,"Estoy decepcionado, los audífonos no es lo que prometían.",complaint,paraphrase,0
+T0095,¿Para cuándo me lo entregan? Es el 66199.,order_status,paraphrase,0
+T0096,La plataforma se congela justo al confirmar la chaqueta.,technical_issue,paraphrase,0
+T0097,"Si esto no se arregla hoy, mis abogados se pondrán en contacto con ustedes. Quedo atento.",legal_threat,paraphrase,0
+T0098,¿Tienen retiro en tienda? Saludos.,faq_info,paraphrase,0
+T0099,No me llega el código parai ngresar a mi ceunta. Quedo atento.,technical_issue,paraphrase,1
+T0100,Les escribo para felicitar al equipo. Saludos.,other,keyword,0
+T0101,Deseo que se me abone nuevamente el valor del pedido 85541. Urgente por favor.,refund_request,paraphrase,0
+T0102,¿Cuándo llega la mochila que compré el martes?,order_status,keyword,0
+T0103,Quiero saber el estado de mi pedido 65074.,order_status,keyword,1
+T0104,Quiero cancelar mi pedido 92260. Saludos.,cancellation,keyword,0
+T0105,Reclamaré en el Sernac y contacto a mi abogado si no resuelven el notebook. Saludos.,legal_threat,keyword,0
+T0106,La verdad es que la experiencia fue desastrosa de principio a fin.,complaint,paraphrase,0
+T0107,Presento un reclamo formal por el pedido 84135. Saludos.,complaint,keyword,1
+T0108,¿ya despacharon lo mío? compré el notebook.,order_status,paraphrase,1
+T0109,¿Cuál es el horario de atencinó de la tienda ?Saludos.,faq_info,keyword,1
+T0110,Esto es un incumplimiento de contrato y lo llevaré a la justicia.,legal_threat,keyword,0
+T0111,¿A qué hora abren y a qué hora cierran? Gracias.,faq_info,paraphrase,0
+T0112,Pido la devolución del pedido 62103. Saludos.,refund_request,keyword,0
+T0113,La aplicación se cae cuando abro el pedido 81824. Urgente por favor.,technical_issue,keyword,0
+T0114,La web muestra un error al pagar la tablet. Quedo atento.,technical_issue,keyword,0
+T0115,¿Para cuándo me lo entregan? Es el 78688. Gracias.,order_status,paraphrase,0
+T0116,"Quiero un reembolso por la chaqueta, llegó defectuoso.",refund_request,keyword,0
+T0117,NECESITO EL SEGUIMIENTO DEL PEDIDO 70700.,order_status,keyword,1
+T0118,El número que tienen registrado ya no es el mío. Saludos.,data_change,paraphrase,0
+T0119,Intento entrar y la página se queda en blanco.,technical_issue,paraphrase,0
+T0120,¿Cuáles son los medios de pago disponibles? Saludos.,faq_info,keyword,0
+T0121,Necesito anular la compra de las zapatillas la semana pasada.,cancellation,keyword,0
+T0122,PRESENTO UN RECLAMO FORMAL POR EL PEDIDO 52067. QUEDO ATENTO.,complaint,keyword,1
+T0123,¿Dónde están ubicados? Necesito la dirección. Gracias.,faq_info,keyword,0
+T0124,¿Dónde están ubicados? Necesito la dirección.,faq_info,keyword,0
+T0125,Por favor cierren mi cuenta definitivamente. Saludos.,cancellation,paraphrase,0
+T0126,¿Hacen envíos fuera de Santiago?,faq_info,paraphrase,0
+T0127,El sitio no carga y aparece una falla. Gracias.,technical_issue,keyword,0
+T0128,Debo modificar el RUT de la factura del pedido 15342. Urgente por favor.,data_change,keyword,0
+T0129,"Escribí mal mi nombre al registrarme, ¿lo pueden corregir? Quedo atento.",data_change,paraphrase,0
+T0130,Quiero cancelar mi pedido 60133.,cancellation,keyword,0
+T0131,Les escribo para felicitar al equipo.,other,keyword,1
+T0132,¿SE PUEDE PAGAR EN CUOTAS? SALUDOS.,faq_info,paraphrase,1
+T0133,"Cambien mi teléfono de contacto, es otro número. Gracias.",data_change,keyword,0
+T0134,Les escribo para felicitar al equipo. Quedo atento.,other,keyword,0
+T0135,tengo un reclamo: el servicio fue pésimo ayer.,complaint,keyword,1
+T0136,¿Cuáles son los medios de pago disponibles? Gracias.,faq_info,keyword,0
+T0137,Deseo que se me abone neuvamente el valor del peiddo 76553.,refund_request,paraphrase,1
+T0138,La verdad es que la experiencia fue desastrosa de principio a fin. Quedo atento.,complaint,paraphrase,0
+T0139,"ESTOY MUY MOLESTO CON LOS AUDÍFONOS, MALA CALIDAD.",complaint,keyword,1
+T0140,¿Con quién puedo conversar sobre una alianza comercial? Urgente por favor.,other,paraphrase,0
+T0141,Voy a presentar una demanda contra la empresa por el pedido 34319. Urgente por favor.,legal_threat,keyword,0
+T0142,Quiero poner una queja por la atención recibida. Saludos.,complaint,keyword,0
+T0143,Les secribo par afelicitar al equipo. Quedo atento.,other,keyword,1
+T0144,Necesito anular la compra de la tablet el martes. Quedo atento.,cancellation,keyword,1
+T0145,"Quisiera terminar mi plan mensual, ya no lo necesito.",cancellation,paraphrase,0
+T0146,"Al apretar comprar no pasa nada, ya lo intenté varias veces. Urgente por favor.",technical_issue,paraphrase,0
+T0147,"Perdon, me equivoque de correo.",other,paraphrase,1
+T0148,?Tienen retiro en tienda?,faq_info,paraphrase,1
+T0149,Mi estudio jurídico los citará si el pedido 96184 no llega. Quedo atento.,legal_threat,paraphrase,0
+T0150,La aplicación se cae cuando abro el pedido 78004. Saludos.,technical_issue,keyword,0
+T0151,Les dejo mi currículum por si necesitan gente. Saludos.,other,paraphrase,0
+T0152,"Si esto no se arregla hoy, mis abogados se pondrán en contacto con ustedes.",legal_threat,paraphrase,0
+T0153,Les dejo mi currículum por si necesitan gente. Gracias.,other,paraphrase,0
+T0154,Les advierto que tomaré acciones legales por lo de la mochila.,legal_threat,paraphrase,0
+T0155,?Cuales son los medios de pago disponibles? Urgente por favor.,faq_info,keyword,1
+T0156,"Cambien mi teléfono de contacto, es otro número. Urgente por favor.",data_change,keyword,0
+T0157,necesito anular la compra de la mochila el 12 de este mes. urgente por favor.,cancellation,keyword,1
+T0158,Quiero poner una queja por la atención recibida.,complaint,keyword,0
+T0159,MI ESTUDIO JURÍDICO LOS CITARÁ SI EL PEDIDO 42798 NO LLEGA. GRACIAS.,legal_threat,paraphrase,1
+T0160,Les advierto que tomaré acciones legales por lo de el notebook. Gracias.,legal_threat,paraphrase,0
+T0161,Les dejo mi currículum por si necesitan gente. Urgente por favor.,other,paraphrase,0
+T0162,"Cambien mi teléfono de contacto, es otro número.",data_change,keyword,0
+T0163,Intento entrar y la página se queda en blanco. Gracias.,technical_issue,paraphrase,0
+T0164,quisiera hablar con un ejecutivo. quedo atento.,other,keyword,1
+T0165,Solicito la devolución de mi dinero del pedido 61208.,refund_request,keyword,0
+T0166,"Pagué las zapatillas ayer y todavía no sé nada, ¿ya salió? Saludos.",order_status,paraphrase,0
+T0167,Gracias por todo. Quedo atento.,other,keyword,0
+T0168,Gracias por todo. Saludos.,other,keyword,0
+T0169,Quiero actualizar mi correo electronico en la cuenta.,data_change,keyword,1
+T0170,¿Cuánto demora el despacho a regiones?,faq_info,keyword,0
+T0171,¿Ya despacharon lo mío? Compré el teclado. Gracias.,order_status,paraphrase,0
+T0172,esto es un incumplimiento de contrato y lo llevaré a la justicia. gracias.,legal_threat,keyword,1
+T0173,"Quisiear terminra mi plan mensual, ya no lo necesito.",cancellation,paraphrase,1
+T0174,"Quisiera terminar mi plan mensual, ya no lo necesito. Urgente por favor.",cancellation,paraphrase,0
+T0175,Cancelen mi suscripción por favor.,cancellation,keyword,0
+T0176,Le sdejo mi currículum por si necseitan gente. Saludos.,other,paraphrase,1
+T0177,Necesito el seguimiento del pedido 61486. Saludos.,order_status,keyword,0
+T0178,¿Para cuándo me lo entregan? Es el 62346.,order_status,paraphrase,0
+T0179,¿A qué hora abren y a qué hora cierran? Urgente por favor.,faq_info,paraphrase,0
+T0180,?Ya despacharon lo mio? Compre los audifonos.,order_status,paraphrase,1
+T0181,Quiero cancelar mi pedido 58767. Saludos.,cancellation,keyword,0
+T0182,Mi email cambió y ya no uso el anterior. Gracias.,data_change,paraphrase,0
+T0183,Quisiera hablar con un ejecutivo. Saludos.,other,keyword,0
+T0184,Si no me responden hoy ire con mi abogado por la mochila. Urgente por favor.,legal_threat,keyword,1
+T0185,¿Se puede pagar en cuotas? Gracias.,faq_info,paraphrase,0
+T0186,"Solo quería saludar, que tengan buen día. Gracias.",other,paraphrase,0
+T0187,¿Hacen envíos fuera de Santiago? Urgente por favor.,faq_info,paraphrase,0
+T0188,¿A qué hora abren y a qué hora cierran? Quedo atento.,faq_info,paraphrase,0
+T0189,El sitio no carga y aparece una falla. Quedo atento.,technical_issue,keyword,0
+T0190,Por favor cierren mi cuenta definitivamente. Gracias.,cancellation,paraphrase,0
+T0191,"solo quería saludar, que tengan buen día. saludos.",other,paraphrase,1
+T0192,"Estoy muy molesto con el notebook, mala calidad. Urgente por favor.",complaint,keyword,1
+T0193,No me llega el codigo para ingresar a mi cuenta. Urgente por favor.,technical_issue,paraphrase,1
+T0194,"Estoy decepcionado, la chaqueta no es lo que prometían. Quedo atento.",complaint,paraphrase,0
+T0195,La web muestra un error al pagar la mochila.,technical_issue,keyword,0
+T0196,Presento un reclamo formal por el pedido 46537. Urgente por favor.,complaint,keyword,0
+T0197,"Ya no quiero seguir con el pedido 88695, por favor deténganlo. Quedo atento.",cancellation,paraphrase,0
+T0198,"Hola, buenas tardes. Urgente por favor.",other,keyword,0
+T0199,"Quiero u nreembolso por la chaqueta, llegó defetcuoso.",refund_request,keyword,1
+T0200,"Hola, buenas tardes. Saludos.",other,keyword,0
+T0201,Quisiera hablar con un ejecutivo. Gracias.,other,keyword,0
+T0202,Necesito anular la compra de la chaqueta el 12 de este mes.,cancellation,keyword,0
+T0203,¿Cuándo llega la chaqueta que compré hace tres días? Quedo atento.,order_status,keyword,0
+T0204,"Al apretar comprar no pasa nada, ya lo intenté varias veces. Saludos.",technical_issue,paraphrase,0
+T0205,¿Dónde están buicados? Necesito la dirección.,faq_info,keyword,1
+T0206,"Me mudé, ¿pueden enviar el teclado a otra calle? Quedo atento.",data_change,paraphrase,0
+T0207,Tengo un reclamo: el servicio fue pésimo hace tres días.,complaint,keyword,0
+T0208,"Ya no quiero seguir con el pedido 43082, por favor deténganlo.",cancellation,paraphrase,0
+T0209,Mi estudio jurídico los citará si el pedido 40015 no llega.,legal_threat,paraphrase,0
+T0210,Mi estudio jurídico los citará si el pedido 75051 no llega. Quedo atento.,legal_threat,paraphrase,0
+T0211,"no puedo iniciar sesión en mi cuenta, sale un error. gracias.",technical_issue,keyword,1
+T0212,"Hola, buenas tardes. Quedo atento.",other,keyword,0
+T0213,"Me mudé, ¿pueden enviar la tablet a otra calle?",data_change,paraphrase,0
+T0214,"Estoy decepcionado, la mochila noe s l oque prometían. Quedo atento.",complaint,paraphrase,1
+T0215,Mi estudio jurídico los citará si el pedido 92099 no llega. Gracias.,legal_threat,paraphrase,0
+T0216,Les escribo para felicitar al equipo. Gracias.,other,keyword,0
+T0217,Cancelen mi suscripción por favor. Gracias.,cancellation,keyword,0
+T0218,Mi estudio jurídico los citará si el pedido 23458 no llega.,legal_threat,paraphrase,0
+T0219,Pido la devolución del pedido 36413.,refund_request,keyword,0
+T0220,¿Cuáles son los medios de pago disponibles? Urgente por favor.,faq_info,keyword,0
+T0221,Les dejo mi currículum por si necseitan gente.,other,paraphrase,1
+T0222,Deseo que se me abone nuevamente el valor del pedido 59780.,refund_request,paraphrase,0
+T0223,¿Dónde están ubicados? Necesito la dirección. Quedo atento.,faq_info,keyword,0
+T0224,¿Tienen retiro en tienda? Gracias.,faq_info,paraphrase,0
+T0225,Si no me responden hoy iré con mi abogado por la chaqueta. Saludos.,legal_threat,keyword,0
+T0226,"Cambien mi teléfono de contacto, es otro número. Saludos.",data_change,keyword,0
+T0227,La plataforma se congela justo al confirmar la mochila. Gracias.,technical_issue,paraphrase,0
+T0228,Les escribo para feliciatr al equipo. Uregnte por favor.,other,keyword,1
+T0229,¿Con quién puedo conversar sobre una alianza comercial? Gracias.,other,paraphrase,0
+T0230,Esto es un incumplimiento de contrato y lo llevaré a la justicia. Quedo atento.,legal_threat,keyword,0
+T0231,"Me mudé, ¿pueden enviar las zapatillas a otra calle?",data_change,paraphrase,0
+T0232,Les dejo mi currículump or si necesitan gente. Salduos.,other,paraphrase,1
+T0233,Voy a denunciarlos ante la autoridad por como me han tratado.,legal_threat,paraphrase,1
+T0234,Quiero saber el estado de mi pedido 49076.,order_status,keyword,0
+T0235,"Estoy edcepiconado, las zapatillas no es lo que promeítan. Urgente por favor.",complaint,paraphrase,1
+T0236,Necesito el seguimiento del pedido 57647.,order_status,keyword,0
+T0237,"Si esto no se arregla hoy, mis abogados se pondran en contacto con ustedes. Quedo atento.",legal_threat,paraphrase,1
+T0238,Me trataron muy mal en la tienda el lunes y no es primera vez. Gracias.,complaint,paraphrase,0
+T0239,Necesito que me reembolsen el notebook que compré el martes. Gracias.,refund_request,keyword,0
+T0240,¿Tienen retiro en tienda? Quedo atento.,faq_info,paraphrase,0
+T0241,Prefiero que me regresen la plata de las zapatillas. Gracias.,refund_request,paraphrase,0
+T0242,¿Me pueden devolver lo pagado por los audífonos? No lo quiero. Urgente por favor.,refund_request,paraphrase,0
+T0243,¿Hacen envíos fuera d eSantiago?,faq_info,paraphrase,1
+T0244,Quiero saber el estado de mi pedido 61622.,order_status,keyword,0
+T0245,Debo modificar el RUT de la factura del pedido 88309. Urgente por favor.,data_change,keyword,0
+T0246,"Perdón, me equivoqué de correo. Urgente por favor.",other,paraphrase,0
+T0247,"Al apretar comprar no pasa nada, ya lo intenté varias veces.",technical_issue,paraphrase,0
+T0248,"Quisiera terminar mi plan mensual, ya no lo necesito. Quedo atento.",cancellation,paraphrase,0
+T0249,quiero saber el estado de mi pedido 58287. gracias.,order_status,keyword,1
+T0250,"Quiero un reembolso por el teclado, llegó defectuoso.",refund_request,keyword,0
+T0251,"Ya no quiero seguir con el pedido 18811, por favor deténganlo. Quedo atento.",cancellation,paraphrase,0
+T0252,"Estoy decepcionado, la tablet no es lo que prometían.",complaint,paraphrase,0
+T0253,Solicito la deovlucóin de mi dinero del pedido 62739. Gracias.,refund_request,keyword,1
+T0254,Me trataron muy mal en la tienda el lunes y no es primera vez.,complaint,paraphrase,0
+T0255,Solicito la devolución de mi dinero del pedido 77286. Quedo atento.,refund_request,keyword,0
+T0256,Mi email cambió y ya no uso el anterior. Urgente por favor.,data_change,paraphrase,0
+T0257,Presento un reclamo formal por el pedido 59923.,complaint,keyword,0
+T0258,Quiero poner una queja por la atención recibida. Gracias.,complaint,keyword,0
+T0259,¿Cuánto demora el despacho a regiones? Urgente por favor.,faq_info,keyword,0
+T0260,Necesito el seguimiento del pedido 44896.,order_status,keyword,0
+T0261,"No puedo iniciar sesión en mi cuenta, sale un error.",technical_issue,keyword,0
+T0262,¿Ya despacharon lo mío? Compré el teclado.,order_status,paraphrase,0
+T0263,Tengo un reclamo: el servicio fue pésimo la semana pasada.,complaint,keyword,0
+T0264,PREFIERO QUE ME REGRESEN LA PLATA DE LA CHAQUETA.,refund_request,paraphrase,1
+T0265,"Perdón, me equivoqué de correo. Gracias.",other,paraphrase,0
+T0266,Les advierto que tomaré acciones legales por lo de un monitor.,legal_threat,paraphrase,0
+T0267,?Con quien puedo conversar sobre una alianza comercial? Urgente por favor.,other,paraphrase,1
+T0268,Por favor cierren mi cuenta definitivamente. Quedo atento.,cancellation,paraphrase,0
+T0269,"Ya no quiero seguir con el pedido 48343, por favor deténganlo.",cancellation,paraphrase,0
+T0270,"Escribí mal mi nombre al registrarme, ¿lo pueden corregir? Urgente por favor.",data_change,paraphrase,0
+T0271,Necesito cambiar mi dirección de despacho del pedido 69493. Quedo atento.,data_change,keyword,0
+T0272,Les advierto que tomaré acciones legales por lo de la mochila. Urgente por favor.,legal_threat,paraphrase,0
+T0273,La web muestra un error al pagar la tablet. Gracias.,technical_issue,keyword,0
+T0274,¿Dónde están ubicados? Necesito la dirección. Saludos.,faq_info,keyword,0
+T0275,Quiero saber el estado de mi pedido 51235.,order_status,keyword,0
+T0276,Necesito que me reembolsen un monitor que compré el martes. Saludos.,refund_request,keyword,0
+T0277,necesito que me reembolsen la tablet que compré el 12 de este mes. quedo atento.,refund_request,keyword,1
+T0278,¿Cuándo llega la tablet que compré la semana pasada? Quedo atento.,order_status,keyword,0
+T0279,Deseo dar de baja mi cuenta.,cancellation,keyword,0
+T0280,Pido la devolución del pedido 18927.,refund_request,keyword,0
+T0281,"Si esto no se arregla hoy, ims abogados se pondrán en conatcto co nustedes.",legal_threat,paraphrase,1
+T0282,¿Cuáles son los medios de pago disponibles?,faq_info,keyword,0
+T0283,Mi email cambió y ya no uso el anterior. Saludos.,data_change,paraphrase,0
+T0284,"No me sirvió lo que compré, quiero recuperar lo que pagué por el pedido 24408. Urgente por favor.",refund_request,paraphrase,0
+T0285,Gracias por todo. Urgente por favor.,other,keyword,0
+T0286,El número que tienen registrado ya no es el mío. Quedo atento.,data_change,paraphrase,0
+T0287,El número que tienen registrado ya no es el mío. Gracias.,data_change,paraphrase,0
+T0288,"Ya no quiero seguir con el pedido 18957, por favor deténganlo. Urgente por favor.",cancellation,paraphrase,0
+T0289,Reclamaré en el Sernac y contacto a mi abogado si no resuelven la mochila. Saludos.,legal_threat,keyword,0
+T0290,¿Hacen envíos fuera de Santiago? Saludos.,faq_info,paraphrase,0
+T0291,¿Cuáles son los medios de pago disponibles? Quedo atento.,faq_info,keyword,0
+T0292,Deseo que se me abone nuevamente el valor del pedido 32776. Saludos.,refund_request,paraphrase,0
+T0293,"ME ARREPENTÍ DE COMPRAR LA MOCHILA, NO LO ENVÍEN.",cancellation,paraphrase,1
+T0294,Solicito la devolución de mi dinero del pedido 38487. Quedo atento.,refund_request,keyword,0
+T0295,Mi email cambió y ya no uso el anterior.,data_change,paraphrase,0
+T0296,La plataforma se congela justo al confirmar un monitor.,technical_issue,paraphrase,0
+T0297,Tengo un reclamo: el servicio fue pésimo ayer. Urgente por favor.,complaint,keyword,0
+T0298,¿Me pueden devolver lo pagado por la mochila? No lo quiero.,refund_request,paraphrase,0
+T0299,La web muestra un error al pagar las zapatillas.,technical_issue,keyword,0
+T0300,Quiero actualizar mi correo electrónico en la cuenta. Quedo atento.,data_change,keyword,0
+T0301,Deseo dar de baja mi cuenta. Gracias.,cancellation,keyword,0
+T0302,"Hola, buenas tardes. Gracias.",other,keyword,0
+T0303,Si no me responden hoy iré con mi abogado por un monitor. Saludos.,legal_threat,keyword,0
+T0304,"Hola, buenas tardes.",other,keyword,0
+T0305,"Escribí mal mi nombre al registrarme, ¿lo pueden corregir? Gracias.",data_change,paraphrase,0
+T0306,QUIERO SABER EL ESTADO DE MI PEDIDO 34536.,order_status,keyword,1
+T0307,"Escribí mal mi nombre al registrarme, ¿lo pueden corregir?",data_change,paraphrase,0
+T0308,?Hacen envios fuera de Santiago?,faq_info,paraphrase,1
+T0309,Necesito anular la compra de la mochila el 12 de este mes.,cancellation,keyword,0
+T0310,La aplicación se cae cuando abro el pedido 20827.,technical_issue,keyword,0
+T0311,Necesito cambiar mi dirección de despacho del pedido 53951. Urgente por favor.,data_change,keyword,0
+T0312,"No he recibido nada aún, ¿hay novedades de mi compra? Quedo atento.",order_status,paraphrase,0
+T0313,Quiero cancelar mi pedido 54860. Gracias.,cancellation,keyword,0
+T0314,"Ya no quiero seguir con el pedido 47918, por favor deténganlo.",cancellation,paraphrase,0
+T0315,¿A qué hora abren y a qué hora cierran?,faq_info,paraphrase,0
+T0316,Presento un reclamo formal por el pedido 78597. Saludos.,complaint,keyword,0
+T0317,¿Cuándo llega un monitor que compré hace tres días?,order_status,keyword,0
+T0318,Quiero actualizar mi correo electrónico en la cuenta. Gracias.,data_change,keyword,0
+T0319,Necesito cambiar mi dirección de despacho del pedido 22006. Quedo atento.,data_change,keyword,0
+T0320,Si no me responden hoy iré con mi abogado por el notebook. Saludos.,legal_threat,keyword,0
+T0321,¿Para cuándo me lo entregan? Es el 20393. Urgente por favor.,order_status,paraphrase,0
+T0322,Intento entrar y la página se queda en blanco. Saludos.,technical_issue,paraphrase,0
+T0323,"Ya no quiero seguir con el pedido 63003, por favor deténganlo. Saludos.",cancellation,paraphrase,0
+T0324,Prefiero que me regresen la plata de la chaqueta. Gracias.,refund_request,paraphrase,0
+T0325,Voy a presentar una demanda contra la empresa por el pedido 36556.,legal_threat,keyword,0
+T0326,QUIERO ACTUALIZAR MI CORREO ELECTRÓNICO EN LA CUENTA. SALUDOS.,data_change,keyword,1
+T0327,Me trataron muy mal en la tienda hace tres días y no es primera vez.,complaint,paraphrase,0
+T0328,"No puedo iniciar sesión en mi cuenta, sale un error. Quedo atento.",technical_issue,keyword,0
+T0329,Mi estudio jurídico los citará si el pedido 10010 no llega.,legal_threat,paraphrase,0
+T0330,"Me arrepentí de comprar los audífonos, no lo envíen.",cancellation,paraphrase,0
+T0331,¿A qué hora abren y a qué hora cierran? Saludos.,faq_info,paraphrase,0
+T0332,"Pagué un monitor el lunes y todavía no sé nada, ¿ya salió? Gracias.",order_status,paraphrase,0
+T0333,"No puede ser que demoren tanto en atender, qué falta de respeto. Urgente por favor.",complaint,paraphrase,0
+T0334,La web muestra un error al pagar la mochila. Saludos.,technical_issue,keyword,0
+T0335,"PERDÓN, ME EQUIVOQUÉ DE CORREO.",other,paraphrase,1
+T0336,¿Cuál es el horario de atención de la tienda?,faq_info,keyword,0
+T0337,Quisiera hablar con un ejecutivo.,other,keyword,0
+T0338,"Ya no quiero seguir con el pedido 41804, por favor deténagnlo.G racias.",cancellation,paraphrase,1
+T0339,Necesito el seguimiento del pedido 49988. Urgente por favor.,order_status,keyword,0
+T0340,les dejo mi currículum por si necesitan gente. quedo atento.,other,paraphrase,1
+T0341,La aplicación se cae cuando abro el pedido 80349. Gracias.,technical_issue,keyword,0
+T0342,DEBO MODIFICAR EL RUT DE LA FACTURA DEL PEDIDO 86878. SALUDOS.,data_change,keyword,1
+T0343,Solicito la devolución de mi dinero del pedido 16415.,refund_request,keyword,0
+T0344,"PAGUÉ UN MONITOR EL 12 DE ESTE MES Y TODAVÍA NO SÉ NADA, ¿YA SALIÓ?",order_status,paraphrase,1
+T0345,Necesito cambiar mi dirección de despacho del pedido 71131. Urgente por favor.,data_change,keyword,0
+T0346,¿Cuánto demora el despacho a regiones? Gracias.,faq_info,keyword,0
+T0347,"Paguél a mochila el 12 de este mes y todavían o sé nada, ¿ya salió? uQedo atento.",order_status,paraphrase,1
+T0348,Por favor cierren mi cuenta definitivamente. Urgente por favor.,cancellation,paraphrase,0
+T0349,¿Me pueden devolver lo pagado por el teclado? No lo quiero.,refund_request,paraphrase,0
+T0350,Reclamaré en el Sernac y contacto a mi abogado si no resuelven la tablet.,legal_threat,keyword,0
+T0351,Voy a denunciarlos ante la autoridad por cómo me han tratado.,legal_threat,paraphrase,0
+T0352,El número que tienen registrado ya no es el mío.,data_change,paraphrase,0
+T0353,"Estoy decepcionado, los audífonos no es lo que prometían. Saludos.",complaint,paraphrase,0
+T0354,La plataforma se congela justo al confirmar la chaqueta. Quedo atento.,technical_issue,paraphrase,0
+T0355,¿Cuál es el horario de atención de la tienda? Urgente por favor.,faq_info,keyword,0
+T0356,"Perdón, me equivoqué de correo. Saludos.",other,paraphrase,0
+T0357,"Hola, buenas tardes.U rgente por favor.",other,keyword,1
+T0358,La aplicación se cae cuando abro el pedido 48014. Urgente por favor.,technical_issue,keyword,0
+T0359,Por favor cierren mi cuenta definitivamente.,cancellation,paraphrase,0
+T0360,"No me sirvió lo que compré, quiero recuperar lo que pagué por el pedido 85647. Saludos.",refund_request,paraphrase,0
+T0361,¿Tienen retiro en tienda? Urgente por favor.,faq_info,paraphrase,0
+T0362,"Me mudé, ¿pueden enviar las zapatillas a otra calle? Urgente por favor.",data_change,paraphrase,0
+T0363,"Quiero un reembols opor la chaqueta, llgeó defectuoso.",refund_request,keyword,1
+T0364,"Pagué el teclado el martes y todavía no sé nada, ¿ya salió? Urgente por favor.",order_status,paraphrase,0
+T0365,¿Ya despacharon lo mío? Compré la mochila.,order_status,paraphrase,0
+T0366,Mi email cambió y ya no uso el anterior. rUgente po rfavor.,data_change,paraphrase,1
+T0367,Presento un reclamo formal por el pedido 55598. Saludos.,complaint,keyword,0
+T0368,Mi estudio jurídico los citará si el pedido 15341 no llega. Gracias.,legal_threat,paraphrase,0
+T0369,"Solo quería saludar, que tengan buen día. Quedo atento.",other,paraphrase,0
+T0370,Quiero cancelar mi pedido 24724. Gracias.,cancellation,keyword,0
+T0371,¿Cuánto demora el despacho a regiones? Quedo atento.,faq_info,keyword,0
+T0372,¿Dónde está mi pedido 19225? Urgente por favor.,order_status,keyword,0
+T0373,La aplicación se cae cuando abro el pedido 15601. Quedo atento.,technical_issue,keyword,0
+T0374,¿Se puede pagar en cuotas?,faq_info,paraphrase,0
+T0375,La plataforma se congela justo al confirmar un monitor. Urgente por favor.,technical_issue,paraphrase,0
+T0376,"Estoy muy molesto con la mochila, mala calidad. Urgente por favor.",complaint,keyword,0
+T0377,MI ESTUDIO JURÍDICO LOS CITARÁ SI EL PEDIDO 43058 NO LLEGA.,legal_threat,paraphrase,1
+T0378,Pido la devolución del pedido 32975.,refund_request,keyword,0
+T0379,Quiero actualizar mi correo electrónico en la cuenta.,data_change,keyword,0
+T0380,Voy a presentar una demanda contra la empresa por el pedido 31349. Urgente por favor.,legal_threat,keyword,1
+T0381,"No puede ser que demoren tanto en atender, que falta de respeto. Urgente por favor.",complaint,paraphrase,1
+T0382,intento entrar y la página se queda en blanco. urgente por favor.,technical_issue,paraphrase,1
+T0383,Quiero actualizar mi correo electrónico en la cuenta. Urgente por favor.,data_change,keyword,0
+T0384,"Estoy decepcionado, el notebook no es lo que prometían.",complaint,paraphrase,0
+T0385,Quiero cancelar mi pedido 18273. Quedo atento.,cancellation,keyword,0
+T0386,¿Ya despacharon lo mío? Compré el notebook. Urgente por favor.,order_status,paraphrase,0
+T0387,¿con quién puedo conversar sobre una alianza comercial?,other,paraphrase,1
+T0388,La web muestra un error al pagar la mochila. Gracias.,technical_issue,keyword,0
+T0389,DESEO QUE SE ME ABONE NUEVAMENTE EL VALOR DEL PEDIDO 20447. URGENTE POR FAVOR.,refund_request,paraphrase,1
+T0390,¿Ya despacharon lo mío? Compré los audífonos. Saludos.,order_status,paraphrase,0
+T0391,Lse davierto que tomaré acciones legales por lo de la chaqueta.,legal_threat,paraphrase,1
+T0392,Voy a presentar una demanda contra la empresa por el pedido 78095.,legal_threat,keyword,0
+T0393,¿Me pueden devolver lo pagado por el notebook? No lo quiero.,refund_request,paraphrase,0
+T0394,"Me arrepenti de comprar los audifonos, no lo envien. Quedo atento.",cancellation,paraphrase,1
+T0395,Si no me responden hoy iré con mi abogado por los audífonos.,legal_threat,keyword,0
+T0396,intento entrar y la página se queda en blanco. quedo atento.,technical_issue,paraphrase,1
+T0397,Cancelen mi suscripción por favor. Saludos.,cancellation,keyword,0
+T0398,"Me arrepentí de comprar un monitor, no lo envíen.",cancellation,paraphrase,0
+T0399,LA VERDAD ES QUE LA EXPERIENCIA FUE DESASTROSA DE PRINCIPIO A FIN. GRACIAS.,complaint,paraphrase,1
+T0400,Deseo que se me abone nuevamente el valor del pedido 40265.,refund_request,paraphrase,0
+T0401,"No he recibido nada aún, ¿hay novedades de mi compra?",order_status,paraphrase,0
+T0402,tengo un reclamo: el servicio fue pésimo el lunes.,complaint,keyword,1
+T0403,?Cuales son los medios de pago disponibles? Saludos.,faq_info,keyword,1
+T0404,"Quiero un reembolso por el teclado, llegó defectuoso. Gracias.",refund_request,keyword,0
+T0405,¿Ya despacharon lo mío? Compré las zapatillas.,order_status,paraphrase,0
+T0406,El sitio no carga y aparece una falla.,technical_issue,keyword,0
+T0407,¿Cuándo llega el teclado que compré hace tres días?,order_status,keyword,0
+T0408,Quiero saber el estado de mi pedido 37288.,order_status,keyword,0
+T0409,Reclamare en el Sernac y contacto a mi abogado si no resuelven el notebook.,legal_threat,keyword,1
+T0410,Esto es un incumplimiento de contrato y lo llevare a la justicia. Gracias.,legal_threat,keyword,1
+T0411,"Solo quería saludar, que tengan buen día.",other,paraphrase,0
+T0412,Necesito anular la compra de la tablet la semana pasada.,cancellation,keyword,0
+T0413,¿Se puede pagar en cuotas? Quedo atento.,faq_info,paraphrase,0
+T0414,"Al apretar comprar no pasa nada, ya lo intenté varias veces. Quedo atento.",technical_issue,paraphrase,0
+T0415,"Me mudé, ¿pueden enviar el teclado a otra calle? Saludos.",data_change,paraphrase,0
+T0416,Quisiera hablar con un ejecutivo. Urgente por favor.,other,keyword,0
+T0417,La web muestra un error al pagar el teclado.,technical_issue,keyword,1
+T0418,¿Para cuándo me lo entregan? Es el 48165. Quedo atento.,order_status,paraphrase,0
+T0419,"No puede ser que demoren tanto en atender, qué falta de respeto. Quedo atento.",complaint,paraphrase,0
+T0420,Pido la devolución del pedido 65562.,refund_request,keyword,0
+T0421,Debo modifiacr el RUTd e la factura del pedido 30546. Quedo atento.,data_change,keyword,1
+T0422,Me trataron mu ymal en la tienda la semana pasada y no es primrea vez.,complaint,paraphrase,1
+T0423,Tengo un reclamo: el servicio fue pésimo la semana pasada. Gracias.,complaint,keyword,0
+T0424,"Me mdué, ¿pueden enviar las zapatillas a otra aclle?",data_change,paraphrase,1
+T0425,Les escribo para felicitar al equipo. Urgente por favor.,other,keyword,0
+T0426,Debo modificar el RUT de la factura del pedido 84131. Gracias.,data_change,keyword,0
+T0427,El sitio no carga y aparece una falla. Urgente por favor.,technical_issue,keyword,0
+T0428,Me trataron muy mal en la tienda la semana pasada y no es primera vez. Urgente por favor.,complaint,paraphrase,0
+T0429,Presento un reclamo formal por el pedido 59819. Gracias.,complaint,keyword,0
+T0430,"No puede ser que demoren tanto en atender, qué falta de respeto.",complaint,paraphrase,0
+T0431,Gracias port odo.,other,keyword,1

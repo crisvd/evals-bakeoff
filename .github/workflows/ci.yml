@@ -1,0 +1,64 @@
+name: ci
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: evals-bakeoff
+      - uses: actions/checkout@v4
+        with:
+          repository: crisvd/agente-soporte-hitl
+          path: agente-soporte-hitl
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install
+        working-directory: evals-bakeoff
+        run: pip install -r requirements.txt
+      - name: Tests
+        working-directory: evals-bakeoff
+        run: python -m unittest discover -s tests -v
+      - name: Bake-off of the fast systems and regression gate against the committed baselines
+        working-directory: evals-bakeoff
+        run: |
+          python -m evalkit bakeoff --systems majority rules tfidf
+          for s in majority rules tfidf; do python -m evalkit gate baselines/$s.json runs/$s.json; done
+
+  semantic:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: evals-bakeoff
+      - uses: actions/checkout@v4
+        with:
+          repository: crisvd/agente-soporte-hitl
+          path: agente-soporte-hitl
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: /tmp/fastembed_cache
+          key: fastembed-minilm-multilingual
+      - name: Install
+        working-directory: evals-bakeoff
+        run: pip install -r requirements.txt
+      - name: Embeddings arm and its gate
+        working-directory: evals-bakeoff
+        env:
+          FASTEMBED_CACHE_PATH: /tmp/fastembed_cache
+          EVALKIT_SEMANTIC: "1"
+        run: |
+          python -m unittest tests.test_evalkit.TestRealSystems.test_embeddings_system -v
+          python -m evalkit bakeoff --systems embeddings
+          python -m evalkit gate baselines/embeddings.json runs/embeddings.json

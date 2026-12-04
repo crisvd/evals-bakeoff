@@ -1,0 +1,11 @@
+{
+  "_note": "ILLUSTRATIVE PLACEHOLDERS, not a quote. Local systems cost nothing in API fees (their cost is hardware and time). Replace the llm entry with your provider's current price per million tokens before using the cost column to decide anything.",
+  "currency": "USD",
+  "systems": {
+    "majority": {"in_per_1m": 0.0, "out_per_1m": 0.0},
+    "rules": {"in_per_1m": 0.0, "out_per_1m": 0.0},
+    "tfidf": {"in_per_1m": 0.0, "out_per_1m": 0.0},
+    "embeddings": {"in_per_1m": 0.0, "out_per_1m": 0.0},
+    "llm": {"in_per_1m": 0.15, "out_per_1m": 0.60}
+  }
+}
