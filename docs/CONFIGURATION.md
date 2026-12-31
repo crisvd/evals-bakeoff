@@ -2,7 +2,7 @@
 
 | Setting | Where | Default | Effect |
 |---------|-------|---------|--------|
-| `--train`, `--test` | CLI | `data/train.csv`, `data/test.csv` | Datasets (CSV `id,text,intent`, optional `family`, `noisy`) |
+| `--train`, `--test` | CLI | `data/train.csv`, `data/test.csv` | Datasets (CSV `id,text,intent`, optional `family`, `noisy`, `template`) |
 | `--out` | CLI | `runs/` | Where run files are written (git-ignored; `baselines/` holds the committed reference runs) |
 | `--prices` | CLI | `config/prices.json` | Price table. **The `llm` entry is a placeholder**; local systems cost 0 in API fees |
 | `--max-drop` | `gate` | `0.03` | Largest accuracy drop (fraction) allowed even if not statistically significant |

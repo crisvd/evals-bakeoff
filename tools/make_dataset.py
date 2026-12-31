@@ -9,7 +9,9 @@ Design (so the comparison is not rigged in favour of any system):
       para     - says the same thing in other words (paraphrase, no obvious keyword)
       novel    - phrasings that appear ONLY in the test set (generalisation to unseen wording)
   * train = kw + para; test = kw + para + novel, with different random slots, and no text appears in both
-  * a noise pass (no accents, typos, ALL CAPS, lower-case) is applied to ~20% of rows and recorded in `noisy`
+  * a noise pass (no accents, typos, ALL CAPS, lower-case) is applied to ~20% of the rows drawn and recorded in `noisy`. Exact
+    repeats are then discarded, and clean rows repeat more often, so the final share is higher (24% of train, 34% of test)
+  * `template` names the sentence each row was made from: rows of one template are not independent, and evalkit uses it
   * the 44 hand-written tickets of agente-soporte-hitl are NOT used for training: they stay as an external check
 """
 from __future__ import annotations
@@ -118,7 +120,8 @@ def build() -> dict[str, list[dict]]:
         made = 0
         while made < n and tries < n * 40:
             tries += 1
-            text = fill(rng.choice(T[intent][family]), rng) + rng.choice(TAILS)
+            k = rng.choice(range(len(T[intent][family])))
+            text = fill(T[intent][family][k], rng) + rng.choice(TAILS)
             is_noisy = rng.random() < noisy_share
             if is_noisy:
                 text, _ = noise(text, rng)
@@ -127,7 +130,8 @@ def build() -> dict[str, list[dict]]:
                 continue
             seen.add(key)
             bucket.append({"text": text, "intent": intent,
-                           "family": {"kw": "keyword", "para": "paraphrase", "novel": "novel"}[family], "noisy": int(is_noisy)})
+                           "family": {"kw": "keyword", "para": "paraphrase", "novel": "novel"}[family], "noisy": int(is_noisy),
+                           "template": f"{intent}/{family}/{k}"})
             made += 1
 
     for intent in INTENTS:
@@ -147,7 +151,7 @@ def build() -> dict[str, list[dict]]:
 def render(rows: list[dict]) -> str:
     import io
     buf = io.StringIO()
-    w = csv.DictWriter(buf, fieldnames=["id", "text", "intent", "family", "noisy"], lineterminator="\n")
+    w = csv.DictWriter(buf, fieldnames=["id", "text", "intent", "family", "noisy", "template"], lineterminator="\n")
     w.writeheader()
     w.writerows(rows)
     return buf.getvalue()

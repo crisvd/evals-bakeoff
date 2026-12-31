@@ -8,6 +8,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import re
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -56,17 +57,23 @@ def run_system(system, test_rows: list[dict], *, train_rows: list[dict] | None =
         tin, tout = system.usage(r["text"])
         items.append({"id": r["id"], "gold": r["intent"], "pred": pred, "latency_ms": round(ms, 3),
                       "tokens_in": tin, "tokens_out": tout, "error": err,
-                      "family": r.get("family", ""), "noisy": int(r.get("noisy") or 0)})
+                      "family": r.get("family", ""), "template": r.get("template", ""), "noisy": int(r.get("noisy") or 0)})
     return {"schema": 1, "system": system.name, "kind": system.kind,
             "created_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "dataset": {"name": dataset_name, "n": len(test_rows), "sha256": dataset_hash(test_rows)},
             "fit_seconds": round(fit_s, 3), "items": items}
 
 
+def clusters(items: list[dict]) -> list[str]:
+    """One label per row: rows written from the same template are not independent. A row without one stands alone."""
+    return [i.get("template") or f"row:{i['id']}" for i in items]
+
+
 def save_run(run: dict, directory: str | Path) -> Path:
     d = Path(directory)
     d.mkdir(parents=True, exist_ok=True)
-    path = d / f"{run['system']}.json"
+    # A model tag such as llama3.2:1b or org/model is not a file name (on Windows the colon silently writes a hidden stream)
+    path = d / (re.sub(r"[^\w.-]", "_", run["system"]) + ".json")
     path.write_text(json.dumps(run, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     return path
 

@@ -16,14 +16,14 @@ Add `"mine": MySystem` to `REGISTRY`, and a price entry in `config/prices.json` 
 
 ## 2. Use your own data
 
-CSV with columns `id,text,intent` (optional `family`, `noisy` for slices). Pass `--train` and `--test`. Keep three rules:
+CSV with columns `id,text,intent` (optional `family`, `noisy` for slices, and `template`: any label shared by rows that are **not independent**, such as the sentence template or the customer they came from; without it every row counts as independent evidence). Pass `--train` and `--test`. Keep three rules:
 1. **Train and test must not share texts** (and ideally not templates or customers).
 2. **Do not tune on the test set.** Tune on a validation split, then look at the test set once.
 3. Keep a **small external set** written by someone else, even if tiny, and report it separately.
 
 ## 3. Decide the test-set size first
 
-`minimum_detectable_difference(n, discordant_rate)` gives the smallest gap the test can resolve (80% power). With 360 rows and systems that disagree on 15% of rows it is about 6 points; with 44 rows about 17 points. If the gap you care about is smaller than that, collect more data before comparing.
+`minimum_detectable_difference(n, discordant_rate)` gives the smallest gap the test can resolve (80% power). With 360 independent rows and systems that disagree on 15% of rows it is about 6 points; with 44 rows about 16 points. Rows that share a template count for less: pass `design_effect` (4.8 for the closest pair of this bake-off, which disagrees on 20% of rows, so its 360 rows resolve only ~14 points). Adding rows from the same templates barely helps; adding templates does. If the gap you care about is smaller than that, collect more data before comparing.
 
 ## 4. Read a comparison
 

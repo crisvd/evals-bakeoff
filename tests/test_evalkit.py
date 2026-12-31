@@ -2,6 +2,7 @@ import csv
 import json
 import math
 import random
+import re
 import sys
 import tempfile
 import unittest
@@ -94,6 +95,41 @@ class TestStats(unittest.TestCase):
         la, ha = stats.wilson_interval(150, 200)
         lb, hb = stats.wilson_interval(160, 200)
         self.assertTrue(la <= hb and lb <= ha)  # ...although the two separate intervals overlap
+
+    def test_the_cluster_sign_test_is_mcnemar_when_every_row_stands_alone(self):
+        for a, b in ((5, 5), (0, 10), (4, 2), (21, 50)):
+            self.assertAlmostEqual(stats.cluster_sign_test([1] * a + [-1] * b + [0] * 7), stats.mcnemar_exact(a, b))
+
+    def test_the_cluster_sign_test_counts_templates_not_rows(self):
+        diffs, labels = [1] * 40, [i // 10 for i in range(40)]       # 40 wins, but from 4 templates
+        self.assertLess(stats.mcnemar_exact(40, 0), 1e-9)
+        self.assertAlmostEqual(stats.cluster_sign_test(diffs, labels), 2 / 2 ** 4)
+
+    def test_false_alarms_when_rows_share_a_template(self):
+        """Two equally good systems, 30 templates of 10 rows, each template won outright by one of them: the row-level McNemar
+        test finds a 'real' difference far more often than 5% of the time; the test by template does not."""
+        rng, labels, by_row, by_template = random.Random(4), [i // 10 for i in range(300)], 0, 0
+        for _ in range(400):
+            wins = [rng.choice((-1, 0, 1)) for _ in range(30)]
+            diffs = [wins[c] for c in labels]
+            by_row += stats.mcnemar_exact(diffs.count(1), diffs.count(-1)) < 0.05
+            by_template += stats.cluster_sign_test(diffs, labels) < 0.05
+        self.assertGreater(by_row / 400, 0.3)
+        self.assertLess(by_template / 400, 0.08)
+
+    def test_intervals_widen_when_rows_share_a_template(self):
+        correct, labels = [True] * 80 + [False] * 20, [i // 10 for i in range(100)]
+        self.assertEqual(stats.accuracy_interval(correct), stats.wilson_interval(80, 100))
+        self.assertEqual(stats.accuracy_interval(correct, list(range(100))), stats.wilson_interval(80, 100))
+        lo, hi = stats.accuracy_interval(correct, labels)             # 10 templates, each all right or all wrong
+        self.assertLess(lo, stats.wilson_interval(8, 10)[0] + 0.02)
+        lo, hi = stats.accuracy_interval([True] * 100, labels)        # 100% on 10 templates is 10 out of 10, not 100 out of 100
+        self.assertAlmostEqual(lo, stats.wilson_interval(10, 10)[0])
+        mean = lambda xs: sum(xs) / len(xs)  # noqa: E731
+        narrow, wide = stats.bootstrap_ci(mean, correct), stats.bootstrap_ci(mean, correct, clusters=labels)
+        self.assertGreater(wide[1] - wide[0], 2 * (narrow[1] - narrow[0]))
+        with self.assertRaises(ValueError):
+            stats.bootstrap_ci(mean, correct, clusters=[1])
 
     def test_paired_difference_validates_input(self):
         with self.assertRaises(ValueError):
@@ -194,6 +230,15 @@ class TestRunner(unittest.TestCase):
         changed[0]["intent"] = "other"
         self.assertNotEqual(dataset_hash(self.rows), dataset_hash(changed))
 
+    def test_a_model_tag_is_not_used_as_a_file_name(self):
+        run = run_system(Majority(), self.rows, train_rows=self.rows)
+        for tag in ("llm-ollama-llama3.2:1b", "llm-ollama-org/model:7b"):
+            with tempfile.TemporaryDirectory() as d:
+                path = save_run({**run, "system": tag}, d)
+                self.assertEqual([p.name for p in Path(d).iterdir()], [path.name])      # one visible file, no hidden stream
+                self.assertGreater(path.stat().st_size, 100)
+                self.assertEqual(load_run(path)["system"], tag)
+
     def test_unknown_schema_is_rejected(self):
         with tempfile.TemporaryDirectory() as d:
             p = Path(d) / "x.json"
@@ -252,6 +297,21 @@ class TestDatasets(unittest.TestCase):
         self.assertFalse({r["text"].lower() for r in tr} & {r["text"].lower() for r in te})
         self.assertEqual({r["family"] for r in tr}, {"keyword", "paraphrase"})  # 'novel' wording exists only in test
         self.assertIn("novel", {r["family"] for r in te})
+
+    def test_every_template_label_names_a_real_group(self):
+        te = load_rows(ROOT / "data" / "test.csv")
+        self.assertEqual(len({r["template"] for r in te}), 83)
+        self.assertEqual(len({r["template"] for r in te if r["family"] == "novel"}), 18)
+
+    def test_the_committed_report_and_baselines_agree(self):
+        runs = [load_run(ROOT / "baselines" / f"{s}.json") for s in ("majority", "rules", "tfidf", "embeddings")]
+        labels = [r["template"] for r in load_rows(ROOT / "data" / "test.csv")]
+        self.assertTrue(all([i["template"] for i in r["items"]] == labels for r in runs))
+        md = render_markdown(compare(runs, load_prices()), "Bake-off: support-ticket intent")
+        # `evalkit bakeoff` rewrites the report with this machine's latencies: compare everything except those
+        stable = lambda text: [re.sub(r"( \| [\d.]+){2}( \| [\d.]+ \|)$", r"\2", x) for x in text.splitlines()  # noqa: E731
+                               if not x.startswith("Not dominated")]
+        self.assertEqual(stable((ROOT / "reports" / "bakeoff.md").read_text(encoding="utf-8")), stable(md))
 
     def test_every_intent_is_present_in_both_splits(self):
         for name in ("train", "test"):

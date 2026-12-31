@@ -2,7 +2,7 @@
 
   python -m evalkit run tfidf                       # one system -> runs/tfidf.json
   python -m evalkit bakeoff                          # majority, rules, tfidf, embeddings -> runs/ + reports/bakeoff.md
-  python -m evalkit compare runs/rules.json runs/tfidf.json
+  python -m evalkit compare runs/rules.json runs/tfidf.json [--report FILE]
   python -m evalkit gate runs/baseline.json runs/new.json [--max-drop 0.03]   # exit 1 on FAIL
 """
 from __future__ import annotations
@@ -18,6 +18,7 @@ from .runner import load_rows, load_run, run_system, save_run
 from .systems import make_system
 
 ROOT = Path(__file__).resolve().parent.parent
+TITLE = "Bake-off: support-ticket intent"
 LOCAL = ["majority", "rules", "tfidf", "embeddings"]
 
 
@@ -38,7 +39,9 @@ def main(argv: list[str] | None = None) -> int:
     b = sub.add_parser("bakeoff")
     b.add_argument("--systems", nargs="*", default=LOCAL)
     b.add_argument("--report", default=str(ROOT / "reports" / "bakeoff.md"))
-    sub.add_parser("compare").add_argument("runs", nargs="+")
+    c = sub.add_parser("compare")
+    c.add_argument("runs", nargs="+")
+    c.add_argument("--report", default=None, help="also write the comparison to this file")
     g = sub.add_parser("gate")
     g.add_argument("baseline")
     g.add_argument("new")
@@ -50,7 +53,10 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(r, indent=2, default=list))
         return 1 if r["status"] == "FAIL" else 0
     if a.cmd == "compare":
-        print(render_markdown(compare([load_run(x) for x in a.runs], load_prices(a.prices))))
+        md = render_markdown(compare([load_run(x) for x in a.runs], load_prices(a.prices)), TITLE)
+        if a.report:
+            Path(a.report).write_text(md, encoding="utf-8", newline="\n")
+        print(md)
         return 0
     train, test = load_rows(a.train), load_rows(a.test)
     name = Path(a.test).name
@@ -62,7 +68,7 @@ def main(argv: list[str] | None = None) -> int:
     for s in a.systems:
         print(f"running {s} ...", file=sys.stderr)
         runs.append(_run(s, train, test, Path(a.out), name))
-    md = render_markdown(compare(runs, load_prices(a.prices)), "Bake-off: support-ticket intent")
+    md = render_markdown(compare(runs, load_prices(a.prices)), TITLE)
     Path(a.report).parent.mkdir(parents=True, exist_ok=True)
     Path(a.report).write_text(md, encoding="utf-8", newline="\n")
     print(md)
